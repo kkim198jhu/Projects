@@ -1,9 +1,10 @@
 # Machine Learning and Deep Learning
 
-Notebook experiments progress from implementing a classifier to segmenting surgical images and adapting VGG16 to clothing classification.
+Notebook experiments covering linear classifiers, neural networks, surgical image segmentation, transfer learning, Transformer architectures, and parameter-efficient fine-tuning.
 
 | Explore | What you’ll find |
 | --- | --- |
 | [Linear classifiers and multilayer perceptrons](./HW2) | Compare a linear decision boundary with a multilayer model on a classification task. |
-| [Model training and evaluation](./Hw%204) | The notebook pairs a numerical-data exercise with experiments on FashionMNIST, including a baseline model and an improved model. |
-| [Surgical image segmentation and transfer learning](./HW_6) | The two experiments ask different questions. U-Net predicts a foreground mask for a surgical image. The VGG16 experiment compares training from scratch with transfer learning on FashionMNIST. |
+| [Model training and evaluation](./Hw%204) | Explore numerical data and compare baseline and improved neural network models on FashionMNIST. |
+| [Surgical image segmentation and transfer learning](./HW_6) | Implement U-Net for surgical image segmentation and compare training VGG16 from scratch with transfer learning on FashionMNIST. |
+| [Transformers and LoRA fine-tuning](./HW7) | Build a decoder-only GPT model from scratch and train it on Shakespeare. Compare learned positional embeddings with RoPE, evaluate sliding-window attention on longer sequences, and use LoRA to fine-tune the model for folk music generation in ABC notation. |
