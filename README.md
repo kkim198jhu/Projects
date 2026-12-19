@@ -1,20 +1,31 @@
 # Kyle Kim | Projects
 
-I’m a computer science student at Johns Hopkins University with an interest in medical robotics and interactive software. This repository collects coursework and projects ranging from surgical navigation to a cooperative platformer.
+I study computer science at Johns Hopkins University, with a focus on medical robotics, computer vision, and interactive software. This repository brings together my coursework and personal projects.
 
-For a closer look at my work, start with the tracked-pointer registration project in Computer-Integrated Surgery or explore the playable level mechanics in Let’s Face It Together.
+## Featured projects
 
-| Explore | What you’ll find |
+### [Computer-Integrated Surgery](./CIS_I_Course%20copy)
+
+How do you locate the tip of a tracked pointer relative to a patient's anatomy? In three simulations, I worked on tool localization, robot calibration, and registration of tracked points to a femur surface.
+
+### [Computer Vision](./Computer%20Vision)
+
+I built a circle detector to find coins, matched keypoints to stitch images, and compared a convolutional neural network with CLIP on photos and sketches. The [image search notebook](./Computer%20Vision/hw3.ipynb) also lets you search CIFAR-10 with phrases like “a red vehicle.”
+
+### [Let’s Face It Together](./Lets-Face-It-Together)
+
+I built a two-player Java platformer where emotions shape how players solve puzzles. Players navigate wind zones, switch gravity, and break through walls together.
+
+## More projects
+
+| Project | What I worked on |
 | --- | --- |
-| [Computer-Integrated Surgery](./CIS_I_Course%20copy) | Three simulations explore how to locate a surgical tool, calibrate a robot, and align tracked measurements with a femur surface. |
-| [Let’s Face It Together](./Lets-Face-It-Together) | A two-player Java platformer built around emotions. The levels pair platforming puzzles with mechanics such as wind zones, gravity switches, and breakable walls. |
-| [Augmented Reality](./AR) | Tracking experiments and wall-placement prototypes explore how virtual objects can be positioned in a physical space. |
-| [Computer Vision](./Computer%20Vision) | Image stitching and stereo disparity explore what can be recovered from two views of a scene. |
-| [Machine Learning and Deep Learning](./MLDL) | Notebook experiments progress from implementing a classifier to segmenting surgical images and adapting VGG16 to clothing classification. |
-| [C Programming](./C) | Two command-line projects work with grids of pixels and letters. |
-| [C++ Programming](./C%2B%2B) | A chess game and a tree implementation illustrate two ways to organize C++ objects. |
-| [Human–Computer Interaction](./HCI) | Prototype walkthroughs document heuristic evaluations at two levels of design fidelity. |
-| [MATLAB](./Matlab) | A graphical implementation of Conway’s Game of Life pairs a cellular automaton with run-length encoding for patterns. |
-| [Python Programming](./Python) | Two small projects use Python for text analysis and polynomial arithmetic. |
-| [Data Structures in Java](./Data%20Structures%28Java%29) | Five projects connect data structure choices to practical tasks, from searching a street graph to measuring the work performed by a sorting algorithm. |
-| [Computer Systems Fundamentals](./Assembly%20and%20C%20%2B%2B%20extended) | The Spring 2025 systems coursework is tracked as a Git submodule. The parent repository records the course repository at a specific commit. |
+| [Augmented Reality](./AR) | Tracking and wall placement for positioning virtual objects in a physical space. |
+| [Machine Learning and Deep Learning](./MLDL) | Classifier implementation, surgical image segmentation, and transfer learning with VGG16 on Fashion-MNIST. |
+| [C Programming](./C) | Two command-line programs that process pixel grids and letter grids. |
+| [C++ Programming](./C%2B%2B) | A chess game and a tree data structure. |
+| [Human–Computer Interaction](./HCI) | Prototype walkthroughs and heuristic evaluations of low- and high-fidelity designs. |
+| [MATLAB](./Matlab) | Conway’s Game of Life with a graphical interface and run-length encoding for patterns. |
+| [Python Programming](./Python) | Text analysis and polynomial arithmetic. |
+| [Data Structures in Java](./Data%20Structures%28Java%29) | Five projects covering topics such as street graph search and sorting performance. |
+| [Computer Systems Fundamentals](./Assembly%20and%20C%20%2B%2B%20extended) | Spring 2025 systems coursework, linked as a Git submodule. |
