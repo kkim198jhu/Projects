@@ -14,3 +14,12 @@ out/
 UserSettings/
 MemoryCaptures/
 Recordings/
+
+.DS_Store
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+assignment4.zip
+Lets-Face-It-Together/bin/
